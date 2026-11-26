@@ -1,0 +1,22 @@
+# Default parameters for Artificial Gorilla Troops Optimizer (GTO) branch
+default:
+  population_size: 30
+  p: 0.03
+  beta: 3.0
+  w: 0.8
+  max_nfe: 30000
+
+dimensions:
+  unimodal: [30, 100]
+  multimodal: [30, 100]
+
+baselines:
+  pso:
+    w: 0.729
+    c1: 1.49445
+    c2: 1.49445
+  gwo:
+    a_initial: 2.0
+    a_final: 0.0
+  woa:
+    b: 1.0
